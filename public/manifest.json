@@ -1,6 +1,6 @@
 {
-  "name": "Sultan Lesson",
-  "short_name": "Sultan",
+  "name": "ملاحظاتي اليومية",
+  "short_name": "ملاحظاتي",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f172a",
